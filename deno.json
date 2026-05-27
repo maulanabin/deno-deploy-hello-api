@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net main.js",
+    "dev": "deno run --allow-net --watch main.js"
+  },
+  "lint": {
+    "rules": {
+      "tags": ["recommended"]
+    }
+  },
+  "fmt": {
+    "lineWidth": 100,
+    "semiColons": true,
+    "singleQuote": false
+  }
+}
